@@ -15,12 +15,12 @@ repositories {
     mavenCentral()
     maven("https://hub.spigotmc.org/nexus/content/repositories/snapshots/")
     maven("https://libraries.minecraft.net/")
-    maven("https://nexus.leonardbausenwein.de/repository/maven-public/")
     maven("https://repo.dmulloy2.net/repository/public/")
     maven("https://repo.extendedclip.com/content/repositories/placeholderapi/")
     maven("https://repo.codemc.org/repository/maven-public/")
     maven("https://repo.codemc.org/repository/maven-snapshots/")
     maven("https://repo.codemc.io/repository/maven-snapshots/")
+    maven("https://repo.codemc.io/repository/maven-public/")
 }
 
 dependencies {
@@ -40,13 +40,13 @@ dependencies {
     implementation("de.tr7zw:item-nbt-api:2.11.1")
 
     // UI
-    implementation("de.cubbossa:MenuFramework:1.2")
+    // implementation("de.cubbossa:MenuFramework:1.2")
 
     // Precompiled Particles
     implementation("xyz.xenondevs:particle:1.8.4")
 
     // Client ArmorStands
-    implementation("de.cubbossa:ClientEntities:1.3.6")
+    // implementation("de.cubbossa:ClientEntities:1.3.6")
 }
 
 tasks {

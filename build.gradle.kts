@@ -6,7 +6,7 @@ plugins {
 
 java {
     toolchain {
-        languageVersion.set(JavaLanguageVersion.of(17))
+        languageVersion.set(JavaLanguageVersion.of(21))
     }
 }
 
@@ -20,10 +20,12 @@ subprojects {
     }
 
     repositories {
+        mavenLocal()
         mavenCentral()
         maven("https://nexus.leonardbausenwein.de/repository/maven-public/")
         maven("https://s01.oss.sonatype.org/content/repositories/snapshots")
         maven("https://nexus.leonardbausenwein.de/repository/maven-public/")
+        maven("https://repo.codemc.io/repository/maven-public/")
     }
 
     dependencies {
